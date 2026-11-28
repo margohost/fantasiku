@@ -19,7 +19,7 @@
 import{initializeApp}from"https://www.gstatic.com/firebasejs/10.14.1/firebase-app.js";
 import{getDatabase,ref,onValue,push,set,update,remove}from"https://www.gstatic.com/firebasejs/10.14.1/firebase-database.js";
 import{getAuth,onAuthStateChanged,signInWithEmailAndPassword,signOut}from"https://www.gstatic.com/firebasejs/10.14.1/firebase-auth.js";
-const cfg={apiKey:"AIzaSyC7w1wrqoevkmaTwHKYGLJkF6GeW-6sWb",authDomain:"chatpoetrizza.firebaseapp.com",databaseURL:"https://chatpoetrizza-default-rtdb.asia-southeast1.firebasedatabase.app",projectId:"chatpoetrizza",storageBucket:"chatpoetrizza.firebasestorage.app",messagingSenderId:"266532761920",appId:"1:266532761920:web:4933f0ac9323fbed364aa5"};
+const cfg={apiKey:"AIzaSyC7w1wrqoevkmaTwHKYGLJkF6GeW-6sWb8",authDomain:"chatpoetrizza.firebaseapp.com",databaseURL:"https://chatpoetrizza-default-rtdb.asia-southeast1.firebasedatabase.app",projectId:"chatpoetrizza",storageBucket:"chatpoetrizza.firebasestorage.app",messagingSenderId:"266532761920",appId:"1:266532761920:web:4933f0ac9323fbed364aa5"};
 const ADMIN="margohost@gmail.com",app=initializeApp(cfg),db=getDatabase(app),auth=getAuth(app),vref=ref(db,"galleryVideos");
 const $=id=>document.getElementById(id),esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c])),safe=s=>{try{let u=new URL(s);return["https:","http:"].includes(u.protocol)?u.href:""}catch{return""}};
 let videos=[],admin=false,cat="Semua",page=1;const perPage=10;
